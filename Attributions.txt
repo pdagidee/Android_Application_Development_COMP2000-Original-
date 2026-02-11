@@ -1,0 +1,9 @@
+Icon Provision:
+Google Material Design Icons:
+
+Flaticon (Freepik):
+Pizza: <a href="https://www.flaticon.com/free-icons/pizza" title="pizza icons">Pizza icons created by Freepik - Flaticon</a>
+Spaghetti: <a href="https://www.flaticon.com/free-icons/pasta" title="pasta icons">Pasta icons created by Freepik - Flaticon</a>
+Lasagna: <a href="https://www.flaticon.com/free-icons/lasagna" title="lasagna icons">Lasagna icons created by Freepik - Flaticon</a>
+Pasta: <a href="https://www.flaticon.com/free-icons/pasta" title="pasta icons">Pasta icons created by Freepik - Flaticon</a>
+

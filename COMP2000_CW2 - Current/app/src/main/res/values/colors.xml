@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!--Color for AppBar and other header and button elements-->
+    <color name="red_A700">#D50000</color>
+
+    <!-- Color for icon states -->
+    <color name="icon_blue">#70D9FF</color>
+    <color name="icon_blue2">#17AAFF</color>
+
+    <!--Colors for text -->
+    <color name="text_title">#FF000000</color>
+    <color name="text_descriptions">#D50000</color>
+
+    <!--Colors for Background -->
+    <color name="activity_background_color">#FAFAFA</color>
+
+    <!--Color for the CardView-->
+    <color name="card_background">#F5F5DC</color>
+
+    <!--Color for unclicked buttons -->
+    <color name="unclicked_buttons">#D50000</color>
+    <!--Color for clicked buttons -->
+    <color name="clicked_buttons"> #F20707</color>
+    <!--Color for default button color-->
+    <color name="default_button_color">#D50000</color>
+</resources>

@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">COMP2000_CW2</string>
+
+
+
+    <!-- Strings for contentDescriptions -->
+    <string name="user_icon_description"> This is the icon for the user</string>
+
+    <!-- Strings for NavBar Elements -->
+    <string name="menu_title">Menu</string>
+    <string name="home_title">Home</string>
+    <string name="notifs_title">Notifications</string>
+
+    <!-- String for Back buttons-->
+    <string name="back_bttn_title">Back</string>
+
+    <!-- String for Delete buttons-->
+     <string name="delete_bttn_text">Delete</string>
+    <!-- Strings for Edit Buttons -->
+     <string name="edit_bttn_text">Edit</string>
+
+    <!-- Strings for Save buttons-->
+    <string name="save_bttn_title">Save</string>
+
+
+
+    <!-- STRINGS FOR USER LOGIN or REGISTER PAGE -->
+         <!-- String for credentials and password -->
+         <string name="credentials_username">Username: </string>
+          <string name="credentials_password">Password: </string>
+
+         <!-- Strings for account creation and forgotten password links -->
+          <string name="sign_in_link"> Don\'t have an account?</string>
+          <string name="password_reset"> Forgot password?</string>
+
+         <!-- Direction string for credentials -->
+          <string name="login_text"> Enter your credentials</string>
+
+         <!-- Direction string to login page -->
+          <string name="dir_login"> Already have an account? Login in here</string>
+
+         <!--String for Login-Button-->
+          <string name="login_button"> Login</string>
+    <!-- STRINGS FOR GUESTS/STAFF DASHBOARD -->
+    <!-- String for welcome/dashboard text -->
+    <string name="welcome_dashboard_text"> Hi, {User}</string>
+
+    <!--STRINGS FOR USER DASHBOARDS -->
+        <!--String for creating reservation button -->
+         <string name="create_res_bttn">Create Reservation</string>
+        <!--String for editing reservation button -->
+         <string name="edit_res_bttn">Edit Reservations</string>
+    <string name="view_reservations"> View Reservations</string>
+        <!--String for settings button -->
+         <string name="settings_bttn">Settings</string>
+        <!--String for viewing reservations button-->
+         <string name="view_res_bttn">View Reservations</string>
+        <string name="menu_bttn">Menu</string>
+
+    <!-- STRINGS FOR NOTIFICATION SETTINGS PAGE -->
+
+
+    <!--STRINGS FOR VIEWING/EDITING/CREATING MENU PAGES-->
+     <string name="menu_item_title"> Menu Item Title</string>
+    <string name="menu_item_price"> Price</string>
+    <string name="menu_item_description">Description</string>
+    <!-- Placeholder text for Long Menu Descriptions-->
+    <string name="placeholder_desc"> Lorem ipsum dolor sit amet,
+        consectetur adipiscing elit, sed do eiusmod tempor,
+        incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco,
+        laboris nisi ut aliquip ex ea commodo consequat. </string>
+    <string name="edit_image">Change image</string>
+     <!--Placeholder text for Menu Price-->
+    <string name="placeholder_price">$0.00</string>
+    <!--STRINGS FOR EDITING OR CREATING RESERVATIONS-->
+      <string name="number_of_guests"> No. of people</string>
+      <string name="res_name"> Reservation Name</string>
+      <string name="phone_number">Mobile No</string>
+      <string name="res_time">Time</string>
+      <string name="res_date">Date</string>
+      <string name="save_res">Save</string>
+      <string name="cancel_res">Cancel</string>
+    <string name="res_status">Reservation Status</string>
+
+    <!--STRINGS FOR MENU PAGES-->
+     <string name="menupg_title">Menu</string>
+    <string name="add_bttn">Add</string>
+
+    <!--STRINGS FOR VIEWING RESERVATIONS-->
+     <string name="view_res_name">Reservation Name</string>
+    <string name="res_name_placeholder">Cicero</string>
+    <string name="view_res_time">Time</string>
+    <string name="res_time_placeholder">0:00</string>
+    <string name="view_res_date">Date</string>
+    <string name="res_date_placeholder">DD/MM/YYYY</string>
+    <string name="res_status_placeholder">Confirmed</string>
+    <string name="cancel_button">Cancel</string>
+
+    <!--STRINGS FOR SETTINGS-->
+    <string name="settings_title">Settings</string>
+
+
+</resources>

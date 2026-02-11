@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- THESE ARE THE COLORS THAT WILL BE DISPLAYED WHEN AN ICON FROM THE NAV_BAR IS SELECTED-->
+    <!-- When icon is pressed-->
+    <item android:color="@color/icon_blue" android:state_pressed="true"/>
+    <!--When the icon is hovered over-->
+    <item android:color="@color/icon_blue2" android:state_hovered="true"/>
+</selector>

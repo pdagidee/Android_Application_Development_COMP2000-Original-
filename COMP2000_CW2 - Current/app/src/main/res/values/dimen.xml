@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    
+    <!--Size for padding of background-->
+    <dimen name="background_padding"> 16dp</dimen>
+
+    <!--Size for padding of constraints within cards-->
+    <dimen name="card_padding">16dp</dimen>
+
+    <!--Size for text within cards-->
+    <dimen name="card_text_size">16sp</dimen>
+
+    <!--Size for text titles -->
+    <dimen name="title_text_size">22sp</dimen>
+
+    <!--Dimensions for constraint padding-->
+    <dimen name="constraint_padding">16dp</dimen>
+
+    <!--Dimensions for item_layout card heights-->
+    <dimen name="item_card_layout_heights">79dp</dimen>
+
+    <!--Dimensions for activity card constraint heights -->
+    <dimen name="activity_card_height">511dp</dimen>
+
+    <!--Dimensions for image icon heights and widths -->
+    <dimen name="img_height">101dp</dimen>
+    <dimen name="img_width">111dp</dimen>
+
+</resources>

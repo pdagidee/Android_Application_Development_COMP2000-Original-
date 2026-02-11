@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/create_reservation"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4FD">
+
+    <!-- THIS IS THE BASIC ACTIVITY FOR THE CREATING RESERVATIONS PAGE-->
+    <View
+        android:id="@+id/create_res_view"
+        android:layout_width="335dp"
+        android:layout_height="511dp"
+        android:background="#F5F5DC"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.468" />
+
+    <TextView
+        android:id="@+id/create_res_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Create Reservations"
+        android:textColor="@color/red_A700"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.076"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.086"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/create_res_back_bttn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/back_bttn_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.95"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.033" />
+
+    <TextView
+        android:id="@+id/people_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:labelFor="@+id/guests_input"
+        android:text="@string/number_of_guests"
+        android:textColor="@color/text_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/create_res_view"
+        app:layout_constraintEnd_toEndOf="@+id/create_res_view"
+        app:layout_constraintHorizontal_bias="0.071"
+        app:layout_constraintStart_toStartOf="@+id/create_res_view"
+        app:layout_constraintTop_toTopOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.056" />
+
+    <EditText
+        android:id="@+id/guests_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:ems="10"
+        android:inputType="number"
+        app:layout_constraintBottom_toBottomOf="@+id/create_res_view"
+        app:layout_constraintEnd_toEndOf="@+id/create_res_view"
+        app:layout_constraintHorizontal_bias="0.232"
+        app:layout_constraintStart_toStartOf="@+id/create_res_view"
+        app:layout_constraintTop_toTopOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.144"
+        tools:ignore="Autofill,HardcodedText" />
+
+    <TextView
+        android:id="@+id/res_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:labelFor="@id/res_name_input"
+        android:text="@string/res_name"
+        android:textColor="@color/text_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/create_res_view"
+        app:layout_constraintEnd_toEndOf="@+id/create_res_view"
+        app:layout_constraintHorizontal_bias="0.081"
+        app:layout_constraintStart_toStartOf="@+id/create_res_view"
+        app:layout_constraintTop_toTopOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.302" />
+
+    <EditText
+        android:id="@+id/res_name_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        app:layout_constraintBottom_toBottomOf="@+id/create_res_view"
+        app:layout_constraintEnd_toEndOf="@+id/create_res_view"
+        app:layout_constraintHorizontal_bias="0.232"
+        app:layout_constraintStart_toStartOf="@+id/create_res_view"
+        app:layout_constraintTop_toTopOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.416"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:id="@+id/res_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:labelFor="@+id/res_date_input"
+        android:text="@string/res_date"
+        android:textColor="@color/text_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/create_res_view"
+        app:layout_constraintEnd_toEndOf="@+id/create_res_view"
+        app:layout_constraintHorizontal_bias="0.058"
+        app:layout_constraintStart_toStartOf="@+id/create_res_view"
+        app:layout_constraintTop_toTopOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.546" />
+
+    <EditText
+        android:id="@+id/res_date_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:importantForAutofill="no"
+        android:inputType="date"
+        app:layout_constraintBottom_toBottomOf="@+id/create_res_view"
+        app:layout_constraintEnd_toEndOf="@+id/create_res_view"
+        app:layout_constraintHorizontal_bias="0.232"
+        app:layout_constraintStart_toStartOf="@+id/create_res_view"
+        app:layout_constraintTop_toTopOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.675"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:id="@+id/res_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:labelFor="@+id/res_time_input"
+        android:text="@string/res_time"
+        android:textColor="@color/text_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/create_res_view"
+        app:layout_constraintEnd_toEndOf="@+id/create_res_view"
+        app:layout_constraintHorizontal_bias="0.059"
+        app:layout_constraintStart_toStartOf="@+id/create_res_view"
+        app:layout_constraintTop_toTopOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.8" />
+
+    <EditText
+        android:id="@+id/res_time_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="time"
+        app:layout_constraintBottom_toBottomOf="@+id/create_res_view"
+        app:layout_constraintEnd_toEndOf="@+id/create_res_view"
+        app:layout_constraintHorizontal_bias="0.232"
+        app:layout_constraintStart_toStartOf="@+id/create_res_view"
+        app:layout_constraintTop_toTopOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.939"
+        tools:ignore="Autofill,HardcodedText" />
+
+    <Button
+        android:id="@+id/cancel_res_bttn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cancel_res"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/save_res_bttn"
+        app:layout_constraintTop_toBottomOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.339" />
+
+    <Button
+        android:id="@+id/save_res_bttn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/save_res"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/cancel_res_bttn"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/create_res_view"
+        app:layout_constraintVertical_bias="0.339" />
+</androidx.constraintlayout.widget.ConstraintLayout>

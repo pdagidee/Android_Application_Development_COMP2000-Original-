@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/edit_menu_item_pg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4FD">
+
+    <!-- THIS IS THE BASIC ACTIVITY FOR EDITING MENU ITEMS (GUESTS) -->
+
+
+    <View
+        android:id="@+id/edit_mn_view"
+        android:layout_width="335dp"
+        android:layout_height="511dp"
+        android:background="#F5F5DC"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editmenu_title_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.189"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.133" />
+
+    <TextView
+        android:id="@+id/edit_menu_item_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Edit Menu Title"
+        android:textColor="@color/text_title"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:labelFor="@+id/editmenu_title_input"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.107"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.082" />
+
+    <Button
+        android:id="@+id/edit_menu_back_bttn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/back_bttn_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.881"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.051" />
+
+    <TextView
+        android:id="@+id/price_tag_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Price"
+        android:textColor="@color/text_title"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:labelFor="@+id/price_tag_input"
+
+        app:layout_constraintBottom_toBottomOf="@+id/edit_mn_view"
+        app:layout_constraintEnd_toEndOf="@+id/edit_mn_view"
+        app:layout_constraintHorizontal_bias="0.101"
+        app:layout_constraintStart_toStartOf="@+id/edit_mn_view"
+        app:layout_constraintTop_toTopOf="@+id/edit_mn_view"
+        app:layout_constraintVertical_bias="0.386" />
+
+    <EditText
+        android:id="@+id/price_tag_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        app:layout_constraintBottom_toBottomOf="@+id/edit_mn_view"
+        app:layout_constraintEnd_toEndOf="@+id/edit_mn_view"
+        app:layout_constraintStart_toStartOf="@+id/edit_mn_view"
+        app:layout_constraintTop_toTopOf="@+id/edit_mn_view"
+        tools:ignore="Autofill" />
+
+    <TextView
+        android:id="@+id/edit_description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_title"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:text="Edit Description"
+        android:labelFor="@+id/edit_description_input"
+        app:layout_constraintBottom_toBottomOf="@+id/edit_mn_view"
+        app:layout_constraintEnd_toEndOf="@+id/edit_mn_view"
+        app:layout_constraintHorizontal_bias="0.111"
+        app:layout_constraintStart_toStartOf="@+id/edit_mn_view"
+        app:layout_constraintTop_toTopOf="@+id/edit_mn_view"
+        app:layout_constraintVertical_bias="0.703" />
+
+    <EditText
+        android:id="@+id/edit_description_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:gravity="start|top"
+        android:inputType="textMultiLine"
+        app:layout_constraintBottom_toBottomOf="@+id/edit_mn_view"
+        app:layout_constraintEnd_toEndOf="@+id/edit_mn_view"
+        app:layout_constraintHorizontal_bias="0.504"
+        app:layout_constraintStart_toStartOf="@+id/edit_mn_view"
+        app:layout_constraintTop_toTopOf="@+id/edit_mn_view"
+        app:layout_constraintVertical_bias="0.869" />
+
+    <Button
+        android:id="@+id/save_menu_changes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/save_bttn_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/cancel_menu_changes"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edit_mn_view" />
+
+    <Button
+        android:id="@+id/cancel_menu_changes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cancel_button"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/save_menu_changes"
+        app:layout_constraintTop_toBottomOf="@+id/edit_mn_view" />
+
+    <Button
+        android:id="@+id/change_image_bttn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Image"
+        app:layout_constraintBottom_toBottomOf="@+id/edit_mn_view"
+        app:layout_constraintEnd_toEndOf="@+id/edit_mn_view"
+        app:layout_constraintHorizontal_bias="0.971"
+        app:layout_constraintStart_toStartOf="@+id/edit_mn_view"
+        app:layout_constraintTop_toTopOf="@+id/edit_mn_view"
+        app:layout_constraintVertical_bias="0.304" />
+
+    <ImageView
+        android:id="@+id/edit_menu_food_icon"
+        android:layout_width="73dp"
+        android:layout_height="98dp"
+        app:layout_constraintBottom_toBottomOf="@+id/edit_mn_view"
+        app:layout_constraintEnd_toEndOf="@+id/edit_mn_view"
+        app:layout_constraintStart_toStartOf="@+id/edit_mn_view"
+        app:layout_constraintTop_toTopOf="@+id/edit_mn_view"
+        app:layout_constraintVertical_bias="0.06"
+        app:srcCompat="@drawable/menu_book_2_29dp_000000_fill0_wght400_grad0_opsz24" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

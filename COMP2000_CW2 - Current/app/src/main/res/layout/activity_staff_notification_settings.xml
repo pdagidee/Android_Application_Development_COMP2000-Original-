@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/staff_notificaiton_settings"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/background_padding">
+
+    <TextView
+        android:id="@+id/notifs_setts_title_staff"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Notification Settings"
+        android:textColor="@color/red_A700"
+        android:textSize="@dimen/title_text_size"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.152"
+        tools:layout_editor_absoluteX="16dp" />
+
+    <Button
+        android:id="@+id/staff_back_bttn_notif_setts"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/back_bttn_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.925"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.08" />
+
+    <ImageView
+        android:id="@+id/notifs_on_img_staff"
+        android:layout_width="56dp"
+        android:layout_height="54dp"
+        android:layout_marginStart="116dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.346"
+        app:srcCompat="@drawable/notifications_29dp_000000_fill0_wght400_grad0_opsz24" />
+
+    <ImageView
+        android:id="@+id/notifs_off_img_staff"
+        android:layout_width="56dp"
+        android:layout_height="54dp"
+        android:layout_marginStart="116dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.499"
+        app:srcCompat="@drawable/notifications_off_29dp_000000_fill0_wght400_grad0_opsz24" />
+
+    <Button
+        android:id="@+id/save_bttn_notifs_staff"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/save_bttn_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.676"
+        tools:layout_editor_absoluteX="161dp"
+        tools:layout_editor_absoluteY="633dp" />
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/staff_settings_notifs_true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Yes "
+        android:textColor="@color/red_A700"
+        android:textSize="@dimen/title_text_size"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.285"
+        app:layout_constraintStart_toEndOf="@+id/notifs_on_img_staff"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.351"
+        tools:layout_editor_absoluteX="99dp"
+        tools:layout_editor_absoluteY="337dp" />
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/staff_settings_notifs_false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No "
+        android:textColor="@color/red_A700"
+        android:textSize="@dimen/title_text_size"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.28"
+        app:layout_constraintStart_toEndOf="@+id/notifs_off_img_staff"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="99dp"
+        tools:layout_editor_absoluteY="490dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
